@@ -2,6 +2,8 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { ThemeProvider } from "next-themes"
 import { MotionConfig } from "motion/react"
+import { Analytics } from "@vercel/analytics/next"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 import "./globals.css"
 import { site } from "@/lib/site"
@@ -68,6 +70,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
            </SmoothScroll>
           </MotionConfig>
         </ThemeProvider>
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   )

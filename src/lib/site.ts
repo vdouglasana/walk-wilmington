@@ -11,8 +11,8 @@ export const site = {
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : "https://walkwilmington.com",
   // Update this when the site changes.
-  lastUpdated: "November 2026",
-  lastUpdatedISO: "2026-11-11",
+  lastUpdated: "December 2026",
+  lastUpdatedISO: "2026-12-02",
 }
 
 export const nav = [
