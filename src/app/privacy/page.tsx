@@ -58,6 +58,14 @@ export default function PrivacyPage() {
           visited the Paths page this week, along with general details such as country, browser, and
           the site that sent you here.
         </p>
+        <p>
+          It also uses{" "}
+          <a href="https://vercel.com/docs/speed-insights/privacy-policy" target="_blank" rel="noreferrer">
+            Vercel Speed Insights
+          </a>{" "}
+          to measure how fast pages load, so I can fix slow ones. It works the same way: no cookies, and
+          nothing that identifies you.
+        </p>
       </FineSection>
 
       <FineSection title="Other services the site uses">
