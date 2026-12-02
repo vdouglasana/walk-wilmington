@@ -19,9 +19,9 @@ export default function PrivacyPage() {
       current="/privacy"
       intro={
         <p>
-          The short version: this site doesn&apos;t track you, doesn&apos;t show ads, and never sells
-          anything. The only personal information it collects is what you choose to type into the
-          contact form, and that only goes to me.
+          The short version: this site doesn&apos;t follow you around the web, doesn&apos;t show ads, and
+          never sells anything. It counts page visits without cookies, and the only personal information
+          it collects is what you choose to type into the contact form, which only goes to me.
         </p>
       }
     >
@@ -43,9 +43,21 @@ export default function PrivacyPage() {
       <FineSection title="What the site doesn't do">
         <ul>
           <li>No accounts or sign-ups.</li>
-          <li>No ads, and no tracking or advertising cookies.</li>
-          <li>No visitor analytics right now. If that changes, this page will say so first.</li>
+          <li>No ads, and no cookies of any kind.</li>
         </ul>
+      </FineSection>
+
+      <FineSection title="Visitor counts">
+        <p>
+          The site uses{" "}
+          <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noreferrer">
+            Vercel Web Analytics
+          </a>{" "}
+          to count visits, so I can see which pages people read. It doesn&apos;t use cookies, doesn&apos;t
+          store your IP address, and can&apos;t tell who you are. I only see totals, like how many people
+          visited the Paths page this week, along with general details such as country, browser, and
+          the site that sent you here.
+        </p>
       </FineSection>
 
       <FineSection title="Other services the site uses">
